@@ -22,10 +22,10 @@ https://code.google.com/p/satoriya-shiori/downloads/list
 
 上の「Source」をクリックするとソースコードが見られます。
 
-  * 更新履歴は ChangeLog
-  * そだてはChangeLogSodate
-  * httpc SAORIはChangeLogHttpc
-  * おぶ SAORIはChangeLogObu
+  * 更新履歴は [[ChangeLog]]
+  * そだては [[ChangeLogSodate]]
+  * httpc SAORIは [[ChangeLogHttpc]]
+  * おぶ SAORIは [[ChangeLogObu]]
 
 #バグ報告・機能提案
 http://ssp.shillest.net/bts/?project=ms&action=top
