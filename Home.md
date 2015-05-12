@@ -20,10 +20,10 @@ https://drive.google.com/folderview?id=0B0yCcgxQctDAWlVKV01TaFJ1VGM&usp=drive_we
 
 https://code.google.com/p/satoriya-shiori/downloads/list
 
-  * 更新履歴は [[ChangeLog]]
-  * そだては [[ChangeLogSodate]]
-  * httpc SAORIは [[ChangeLogHttpc]]
-  * おぶ SAORIは [[ChangeLogObu]]
+ * 更新履歴は [[ChangeLog]]
+ * そだては [[ChangeLogSodate]]
+ * httpc SAORIは [[ChangeLogHttpc]]
+ * おぶ SAORIは [[ChangeLogObu]]
 
  * [[開発者の方へ|ForDevelopers]]
 
