@@ -1,3 +1,6 @@
+## Mc157-2
+* ＠SAORI を全消ししても元ssuコマンド群が動くようにした
+
 ## Mc157-1
 <!-- * equal内部関数の作成 (bnfs_buy) -->
 * compareの挙動がcompare_caseと同じようになっていたのを修正 (bnfs_buy)
