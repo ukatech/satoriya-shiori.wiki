@@ -5,3 +5,5 @@
 [GitHub Home](https://github.com/ponapalt/satoriya-shiori)
 
 [整備班/里々](http://ms.shillest.net/satoriya.xhtml)
+
+[[ChangeLog]]
