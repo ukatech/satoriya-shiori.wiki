@@ -1,3 +1,9 @@
+## Mc157-1
+* equal内部関数の作成 (bnfs_buy)
+* compareの挙動がcompare_caseと同じようになっていたのを修正 (bnfs_buy)
+* ssuをsatori内部に統合
+* * 「内部SAORI」として扱われるので、今までの辞書をそのまま使用できます
+
 ##Mc156-3 (bnfs_buy)
   * ゼロで割る数式を計算すると落ちる問題を修正
 
