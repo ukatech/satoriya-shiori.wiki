@@ -6,4 +6,4 @@
 
 [整備班/里々](http://ms.shillest.net/satoriya.xhtml)
 
-[[ChangeLog]]
+[[更新履歴|ChangeLog]]
