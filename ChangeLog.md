@@ -2,7 +2,7 @@
 * ＠SAORI を全消ししても元ssuコマンド群が動くようにした
 
 ## Mc157-1
-<!-- * equal内部関数の作成 (bnfs_buy) -->
+* equal内部関数の作成 (bnfs_buy)
 * compareの挙動がcompare_caseと同じようになっていたのを修正 (bnfs_buy)
 * ssuをsatori内部に統合
     * ssu.dllが要らなくなりました (互換のため一応配布パッケージには入れたままにしています)
