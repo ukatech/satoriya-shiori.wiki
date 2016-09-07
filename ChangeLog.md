@@ -1,3 +1,7 @@
+## Mc159-3 (kanade_lab)
+* OnChoiceSelectExのReference1が里々が手を加えたままなのでOnChoiceEnterと同様にして対応
+* \q[,script]が里々が手を加えて動かないので\q[,http://]と同様にして修正
+
 ## Mc159-2 (kanade_lab)
 * 「＄次のトーク」使用時に辞書に「OnTalk」があると次のトークの動作が正しくないことがある問題を修正。
 
