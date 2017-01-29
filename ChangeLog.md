@@ -1,3 +1,6 @@
+## Mc159-4
+* OnCloseイベント以外でも終了タグ自動挿入処理が誤爆していたせいで、OnGhostChangingを書いていない辞書で切り替え時に終了タグが実行されてしまう問題を修正
+
 ## Mc159-3 (kanade_lab)
 * OnChoiceSelectExのReference1が里々が手を加えたままなのでOnChoiceEnterと同様にして対応
 * \q[,script]が里々が手を加えて動かないので\q[,http://]と同様にして修正
