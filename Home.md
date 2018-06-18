@@ -32,7 +32,9 @@ ShioriEchoによるセキュリティ問題はMc147-4で根本的な対策を入
 
 # ダウンロード
 
-## GitHubのリリース機能を使用しています。"Assets"のすぐ下のzipファイルをダウンロードしてください。
+## GitHubのリリース機能を使用しています。
+
+"Assets"のすぐ下のzipファイルをダウンロードしてください。
 
 https://github.com/ponapalt/satoriya-shiori/releases
 
