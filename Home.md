@@ -31,7 +31,12 @@ ssu.dllという1ファイル分の無駄を許容できるようであれば、
 ShioriEchoによるセキュリティ問題はMc147-4で根本的な対策を入れておりますが、同様の問題：外部からの里々スクリプトの実行、危険タグ実行は、ほかの場所でも起こりえます。ご注意下さい。
 
 #ダウンロード
-下記のGoogle Driveからどうぞ。
+
+GitHubのリリース機能を使用しています。"Assets"のすぐ下のzipファイルをダウンロードしてください。
+
+https://github.com/ponapalt/satoriya-shiori/releases
+
+旧バージョンは下記のGoogle Driveからどうぞ。
 
 https://drive.google.com/folderview?id=0B0yCcgxQctDAWlVKV01TaFJ1VGM&usp=drive_web#list
 
