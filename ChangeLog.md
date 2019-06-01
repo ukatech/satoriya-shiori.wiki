@@ -8,8 +8,8 @@
 
 - 例：satori_conf内に以下を記述
 
-	＄辞書接頭辞	dict
-	＄辞書拡張子	uka
+`＄辞書接頭辞	dict`
+`＄辞書拡張子	uka`
 
 ## Mc160-1
 * OnSecondChange等で返り値がある場合にれしば等にログを吐くようにした
