@@ -1,3 +1,15 @@
+## Mc163-1
+
+* 里々CKのコードより以下を取り込み。
+  * タグ検索記法 ≧
+  * コミュニケート構文の条件対応
+  * コミュニケート構文の重複回避対応
+  * OnSecondChangeに対するトークタイミングの提供 ( OnSatoriSecondChange )
+  * 参照： https://github.com/kanadelab/satori_note/wiki/%E9%87%8C%E3%80%85CK
+  * Thanks To : ななっち さん
+* 誤ってUTF-8で保存してしまった辞書ファイルを検出する処理を追加
+* SSP拡張 ErrorLevel / ErrorDescription を使ったエラーログ表示に対応
+
 ## Mc162-2
 * %を含む文字列がリクエスト内にあると落ちる場合がある問題を修正 (Thanks To : id:kanade_lab )
 
