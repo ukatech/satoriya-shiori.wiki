@@ -1,3 +1,10 @@
+## Mc163-3
+
+* UTF-8対応の影響でさとりてがビルドできていなかった問題を修正
+* load_saori命令を追加
+  * これで里々CKのLua以外全てマージ完了
+  * 参照： https://github.com/kanadelab/satori_note/wiki/%E9%87%8C%E3%80%85CK
+
 ## Mc163-2
 
 * UTF-8辞書を検出したら自動変換して何事もなかったかのように動くようにした。
